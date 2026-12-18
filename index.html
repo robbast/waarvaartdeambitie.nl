@@ -4,6 +4,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Waar vaart de Ambitie?</title>
+    <meta name="description" content="Volg beunschip de Ambitie live op de kaart: de laatst bekende positie en de route van de afgelopen 24 uur.">
+    <link rel="canonical" href="https://waarvaartdeambitie.nl/">
+    <meta name="theme-color" content="#0b5c8a">
+
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:url" content="https://waarvaartdeambitie.nl/">
+    <meta property="og:title" content="Waar vaart de Ambitie?">
+    <meta property="og:description" content="Volg het beunschip live op de kaart.">
+    <meta property="og:image" content="https://waarvaartdeambitie.nl/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Waar vaart de Ambitie? Volg het beunschip live op de kaart">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://www.vesselfinder.com">
     <style>
       html, body {
         height: 100%;
@@ -13,10 +32,22 @@
       iframe {
         display: block;
         border: 0;
+        /* schaalt mee bij het draaien van de telefoon */
+        height: 100dvh !important;
+      }
+      h1 {
+        /* alleen voor schermlezers en zoekmachines */
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
       }
     </style>
   </head>
   <body>
+    <h1>Waar vaart de Ambitie?</h1>
     <!-- officiële code van https://www.vesselfinder.com/embed -->
     <script>
       var width = "100%";
